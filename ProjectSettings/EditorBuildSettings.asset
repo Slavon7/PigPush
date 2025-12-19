@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 7c934a9c6c0dfaa4e8e72fa39a2ad475
+  - enabled: 1
+    path: Assets/Scenes/level_1.unity
+    guid: 3fc8acdd13e6c734bafef6554d6fdbcd
+  - enabled: 1
+    path: Assets/Scenes/level_2.unity
+    guid: 01bdd544c8c6ea048b7bc00cb4ec916d
+  - enabled: 1
+    path: Assets/Scenes/level_3.unity
+    guid: 19e65a3850f859241a79de02eda44a58
+  - enabled: 1
+    path: Assets/Scenes/level_4.unity
+    guid: b79eb5ba9bf6b44418311c2879b0ae26
+  - enabled: 1
+    path: Assets/Scenes/level_5.unity
+    guid: 7c93d71afa21c5b409aca705329c23c9
+  - enabled: 1
+    path: Assets/Scenes/level_6.unity
+    guid: c7a79712d8d3d1847863819223dac0fa
+  - enabled: 1
+    path: Assets/Scenes/level_7.unity
+    guid: 4b162a51c94366c40b0d707ad9d130d4
+  - enabled: 1
+    path: Assets/Scenes/level_8.unity
+    guid: bc133c9412781e3428c5712332bb511b
+  - enabled: 1
+    path: Assets/Scenes/level_9.unity
+    guid: 3af1f915f0603634d8192be56fe50d93
+  - enabled: 1
+    path: Assets/Scenes/level_10.unity
+    guid: ae846cc155b3bc244a24ec4f6c662d3c
+  - enabled: 1
+    path: Assets/Scenes/level_11.unity
+    guid: e18aa664f4c25a04fb96e51ff82eaa39
+  - enabled: 1
+    path: Assets/Scenes/level_12.unity
+    guid: 0bbc69616364bf54a82df51032398065
+  - enabled: 1
+    path: Assets/Scenes/level_13.unity
+    guid: 377c652a29e1f894294c57a8d859bb89
+  - enabled: 1
+    path: Assets/Scenes/Levels.unity
+    guid: 89458a6372da29b4ba39ace57bc27db0
+  - enabled: 1
+    path: Assets/Scenes/Options.unity
+    guid: c2a17f5c4c062e6449e67a0faa35b6da
+  m_configObjects:
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: a156bada1fa7ae7449463fc244ddb1c9, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: b045ec7fb5d75ff4baead53ef878f090, type: 2}
+    com.unity.addressableassets: {fileID: 11400000, guid: 9291a04aa87ae7446bf25ca7f7b187fe, type: 2}
+    com.unity.localization.settings: {fileID: 11400000, guid: a2dc04fc873bec2448b46e57d4feebbd, type: 2}

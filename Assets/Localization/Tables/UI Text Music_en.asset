@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI Text Music_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: eebdfda12a7ea814a85c2e61eae38008, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 95117918208
+    m_Localized: 'Policy
+
+      privacy'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 173516275597312
+    m_Localized: Sound Effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 174918699859968
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 179056842129408
+    m_Localized: English
+    m_Metadata:
+      m_Items: []
+  - m_Id: 180000136904704
+    m_Localized: Game developer right now
+    m_Metadata:
+      m_Items: []
+  - m_Id: 180252021637120
+    m_Localized: I'll wake up and update sometime
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181723035353088
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181804828475392
+    m_Localized: Yes, reset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 182967992860672
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3473909835382784
+    m_Localized: Reset Progress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3474764051529728
+    m_Localized: Don't reset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3476461230505984
+    m_Localized: About The Program
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

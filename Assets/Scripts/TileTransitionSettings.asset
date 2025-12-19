@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53e3e202c4237a145a82576683fbdb1f, type: 3}
+  m_Name: TileTransitionSettings
+  m_EditorClassIdentifier: 
+  variants:
+  - {fileID: 11400000, guid: ebbe6c959585c414b83452fd5b4d5cfc, type: 2}
+  - {fileID: 11400000, guid: 2311f0a29a796f24494de5c1bab98b69, type: 2}
+  - {fileID: 11400000, guid: 2d89c987f164de8409d50924f5bc35da, type: 2}
+  - {fileID: 11400000, guid: c518963169d8a78439c966ca6d32e4fc, type: 2}
+  - {fileID: 11400000, guid: eb31270ceb103134aa03d187d3bd5aa0, type: 2}
+  - {fileID: 11400000, guid: cd91e0db9f88211439beea628e9e1cca, type: 2}
+  columns: 50
+  rows: 30
+  scaleDuration: 0.05
+  columnStagger: 0.01
+  rowStagger: 0.005
+  ease: 17
+  centerOnCamera: 1
